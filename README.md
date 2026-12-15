@@ -1,3 +1,4 @@
+https://github.com/editora3am/TCOAAL-PTBR/blob/main/91b682859f543183.png?raw=true
 tradução pt-br - the coffin of andy and leyley
 
 mod de tradução para o português brasileiro. traduz o jogo quase todo, incluindo a imagem do menu inicial (título da capa recriado em português). os nomes originais foram mantidos.
